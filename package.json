@@ -1,0 +1,31 @@
+{
+  "name": "blitzhash-saas-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Next.js + Supabase + Stripe SaaS starter with auth, roles, verified Stripe webhooks and RLS that is tested in CI.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check-env": "node scripts/check-env.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:rls": "node --test test/rls.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.119.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "stripe": "^23.1.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.16",
+    "@types/node": "^24",
+    "@types/react": "^19.3.0",
+    "typescript": "5.9.3"
+  }
+}
