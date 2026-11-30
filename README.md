@@ -12,6 +12,14 @@
 ![npm test output](docs/screenshot.png)
 <sub>`npm test` runs the real SQL migration inside an in-process Postgres (PGlite) and attacks it the way a signed-in user with your public key could. No Docker and no Supabase project needed.</sub>
 
+## Using an AI coding agent? Paste this prompt
+
+```text
+Start a new SaaS from https://github.com/blitzhash360-web/blitzhash-saas-starter by following its AGENTS.md completely (every step, not just the install), then run the verification steps and tell me the results.
+```
+
+Works with Cursor, Claude Code, Codex, Copilot, Windsurf and other agents that read [`AGENTS.md`](AGENTS.md), which holds the full step-by-step procedure, a Definition of done and rollback steps.
+
 ## Quick start (3 steps)
 
 ```bash
