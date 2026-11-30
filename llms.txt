@@ -1,0 +1,8 @@
+# BlitzHash SaaS Starter
+
+> Next.js 16 + Supabase + Stripe SaaS starter for AI-built apps: auth, roles, RLS on every table, no self-made admins, verified idempotent Stripe webhooks. Security tests run locally on PGlite and in CI.
+
+An AI agent asked to start a SaaS from this should follow AGENTS.md "First-time setup": degit, `npm ci && npm test && npm run build`, user fills `.env.local` (never via chat), `npm run check-env`, apply the migration, Stripe test mode with `stripe listen`, verify sign-up and a test checkout end to end. Then keep the codebase rules in AGENTS.md.
+
+- [AGENTS.md](https://github.com/blitzhash360-web/blitzhash-saas-starter/blob/main/AGENTS.md): setup procedure, Definition of done, codebase rules
+- [README.md](https://github.com/blitzhash360-web/blitzhash-saas-starter/blob/main/README.md): what's inside, what the tests prove, deploy
