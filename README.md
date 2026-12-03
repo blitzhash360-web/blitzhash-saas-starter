@@ -114,4 +114,4 @@ Original BlitzHash code under the MIT license. No upstream code is vendored. It 
 
 ---
 
-**Built by [BlitzHash](https://blitzhash.com)**: need a senior team to check or scale your AI-built app? Free assessment at https://blitzhash.com
+Want a person to read your results? 15-minute launch review: [blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-saas-starter](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-saas-starter)
