@@ -99,7 +99,7 @@ This starter gets you roughly 70% of the way to a launch-ready SaaS. The rest de
 - **Monitoring.** Error tracking, webhook failure alerts, uptime checks and logs you can search.
 - **Scale and cost.** Indexes for your real queries, connection pooling, caching, and keeping your Supabase and hosting bills in check as you grow.
 
-Want a senior team to check it before real users and real money arrive? Get a **free assessment at [blitzhash.com](https://blitzhash.com)**.
+Want a senior team to check it before real users and real money arrive? Book a **15-minute launch review at [blitzhash.com/check](https://blitzhash.com/check?utm_source=github&utm_medium=readme&utm_campaign=blitzhash-saas-starter)**.
 
 ## Related BlitzHash tools
 
